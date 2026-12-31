@@ -1,0 +1,2 @@
+# Copie para .dev.vars apenas localmente (ignorado pelo Git e auditado por check-secrets.ps1)
+INBOUND_WORKER_HMAC_SECRET=

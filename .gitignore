@@ -1,0 +1,49 @@
+# Ambientes e segredos (nunca commitar arquivos .env reais)
+.env
+.env.*
+!.env.example
+*.env.local
+
+# Python / FastAPI
+backend/.venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node.js / Next.js
+frontend/node_modules/
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/next-env.d.ts
+*.tsbuildinfo
+
+# Supabase local
+supabase/.temp/
+supabase/.branches/
+
+# Cloudflare Workers (cf CLI)
+workers/*/node_modules/
+workers/*/.cloudflare/
+workers/*/dist/
+workers/*/.dev.vars
+workers/*/secrets.json
+workers/*/.env
+workers/*/.env.*
+!workers/*/.dev.vars.example
+!workers/*/.env.example
+
+# Logs, chaves e arquivos temporários
+*.log
+npm-debug.log*
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+.DS_Store
+Thumbs.db

@@ -1,0 +1,11 @@
+[project]
+name = "gadap-mail-backend"
+version = "0.1.0"
+description = "Backend FastAPI do GADAP Mail (Fase 1: Cloudflare Email Routing + Supabase RLS/MFA aal2)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
